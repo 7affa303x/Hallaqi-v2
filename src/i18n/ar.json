@@ -1,0 +1,92 @@
+{
+  "app": {
+    "name": "حلاقي",
+    "tagline": "ثقة تبدأ بالعناية."
+  },
+  "tabs": {
+    "home": "الرئيسية",
+    "search": "البحث",
+    "camera": "الكاميرا",
+    "forum": "المنتدى",
+    "profile": "الملف الشخصي"
+  },
+  "home": {
+    "greeting_morning": "صباح الخير",
+    "greeting_afternoon": "مساء الخير",
+    "greeting_evening": "مساء الخير",
+    "location": "الجزائر العاصمة",
+    "search_placeholder": "ابحث عن حلاق أو خدمة...",
+    "categories": "الخدمات",
+    "featured": "مميز",
+    "nearby": "الأقرب إليك",
+    "book_now": "احجز الآن",
+    "dzd": "دج",
+    "km": "كم"
+  },
+  "search": {
+    "title": "البحث",
+    "placeholder": "ابحث عن حلاق، خدمة، أو منطقة...",
+    "recent_searches": "عمليات البحث الأخيرة",
+    "popular_services": "الخدمات الشائعة",
+    "filters": "الفلاتر",
+    "price": "السعر",
+    "rating": "التقييم",
+    "distance": "المسافة",
+    "gender": "الجنس",
+    "clear": "مسح",
+    "results": "النتائج"
+  },
+  "camera": {
+    "title": "تحليل AI",
+    "coming_soon": "تحليل AI للشعر قريبًا",
+    "description": "التقط صورة لشعرك واحصل على توصيات مخصصة",
+    "todo": "TODO: Will implement AI Hair Analysis during Development Phase"
+  },
+  "forum": {
+    "title": "المنتدى",
+    "coming_soon": "المجتمع قريبًا",
+    "description": "شارك تجاربك، اسأل الخبراء، وتعرف على أحدث صيحات العناية",
+    "explore": "استكشف الحلاقين",
+    "todo": "TODO: Will implement Community Forum during Development Phase"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "edit": "تعديل",
+    "bookings": "حجوزاتي",
+    "favorites": "المفضلة",
+    "reviews": "تقييماتي",
+    "language": "اللغة",
+    "notifications": "الإشعارات",
+    "help": "المساعدة",
+    "about": "عن التطبيق",
+    "privacy": "الخصوصية",
+    "logout": "تسجيل الخروج",
+    "bookings_count": "{{count}} حجز",
+    "favorites_count": "{{count}} مفضلة",
+    "reviews_count": "{{count}} تقييم"
+  },
+  "auth": {
+    "login_title": "تسجيل الدخول",
+    "phone_label": "رقم الهاتف",
+    "phone_placeholder": "555 123 456",
+    "country_code": "+213",
+    "send_otp": "إرسال رمز التحقق",
+    "otp_title": "التحقق",
+    "otp_label": "أدخل رمز التحقق",
+    "otp_sent": "تم إرسال رمز التحقق إلى {{phone}}",
+    "verify": "تحقق",
+    "resend": "إعادة الإرسال",
+    "resend_in": "إعادة الإرسال بعد {{seconds}} ثانية"
+  },
+  "common": {
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "save": "حفظ",
+    "delete": "حذف",
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "retry": "إعادة المحاولة",
+    "coming_soon": "قريبًا",
+    "done": "تم"
+  }
+}

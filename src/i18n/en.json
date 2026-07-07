@@ -1,0 +1,92 @@
+{
+  "app": {
+    "name": "Hallaqi",
+    "tagline": "Trust begins with care."
+  },
+  "tabs": {
+    "home": "Home",
+    "search": "Search",
+    "camera": "Camera",
+    "forum": "Forum",
+    "profile": "Profile"
+  },
+  "home": {
+    "greeting_morning": "Good morning",
+    "greeting_afternoon": "Good afternoon",
+    "greeting_evening": "Good evening",
+    "location": "Algiers",
+    "search_placeholder": "Search for a barber or service...",
+    "categories": "Services",
+    "featured": "Featured",
+    "nearby": "Nearby",
+    "book_now": "Book Now",
+    "dzd": "DZD",
+    "km": "km"
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Search for barber, service, or area...",
+    "recent_searches": "Recent Searches",
+    "popular_services": "Popular Services",
+    "filters": "Filters",
+    "price": "Price",
+    "rating": "Rating",
+    "distance": "Distance",
+    "gender": "Gender",
+    "clear": "Clear",
+    "results": "Results"
+  },
+  "camera": {
+    "title": "AI Analysis",
+    "coming_soon": "AI Hair Analysis Coming Soon",
+    "description": "Take a photo of your hair and get personalized recommendations",
+    "todo": "TODO: Will implement AI Hair Analysis during Development Phase"
+  },
+  "forum": {
+    "title": "Forum",
+    "coming_soon": "Community Coming Soon",
+    "description": "Share your experiences, ask experts, and discover the latest care trends",
+    "explore": "Explore Barbers",
+    "todo": "TODO: Will implement Community Forum during Development Phase"
+  },
+  "profile": {
+    "title": "Profile",
+    "edit": "Edit",
+    "bookings": "My Bookings",
+    "favorites": "Favorites",
+    "reviews": "My Reviews",
+    "language": "Language",
+    "notifications": "Notifications",
+    "help": "Help",
+    "about": "About",
+    "privacy": "Privacy",
+    "logout": "Logout",
+    "bookings_count": "{{count}} bookings",
+    "favorites_count": "{{count}} favorites",
+    "reviews_count": "{{count}} reviews"
+  },
+  "auth": {
+    "login_title": "Login",
+    "phone_label": "Phone Number",
+    "phone_placeholder": "555 123 456",
+    "country_code": "+213",
+    "send_otp": "Send Verification Code",
+    "otp_title": "Verification",
+    "otp_label": "Enter verification code",
+    "otp_sent": "Code sent to {{phone}}",
+    "verify": "Verify",
+    "resend": "Resend",
+    "resend_in": "Resend in {{seconds}}s"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "coming_soon": "Coming Soon",
+    "done": "Done"
+  }
+}
